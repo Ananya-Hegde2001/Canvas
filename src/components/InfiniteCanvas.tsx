@@ -3,6 +3,7 @@ import { Plus, Minus, Maximize2 } from 'lucide-react';
 import { Viewport, distance, midpoint, type Point } from '../lib/viewport';
 import { useAppStore, type Element as CanvasElement } from '../store/useAppStore';
 
+// We track active pointers for panning and pinch zooming. For drawing, we rely on pointer events + state in the store.
 type PointerData = { id: number; pos: Point };
 type Draft = NonNullable<ReturnType<typeof useAppStore.getState>['draft']>;
 
