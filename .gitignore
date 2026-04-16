@@ -5,6 +5,7 @@ node_modules/
 dist/
 *.tsbuildinfo
 
+/build/
 # Logs
 npm-debug.log*
 yarn-debug.log*
